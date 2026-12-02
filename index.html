@@ -1,11 +1,296 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Portfólio - Karla Alves </title>
+    <meta name="description" content="Portfólio de Karla Alves. Conheça meus projetos e conhecimentos em Java, HTML, CSS e JavaScript.">
+
+    <title>Karla Alves | Portfólio</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>KarlaAlves2024</h1>
+
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#inicio" class="logo">
+                Karla<span>Alves.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Abrir menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- INÍCIO -->
+        <section class="hero container" id="inicio">
+
+            <div class="hero-content">
+                <span class="hero-subtitle">
+                    OLÁ, SEJA BEM-VINDO(A) AO MEU PORTFÓLIO
+                </span>
+
+                <h1>
+                    Karla Alves<span class="gold-dot">.</span>
+                </h1>
+
+                <h2>Desenvolvedora em formação</h2>
+
+                <p>
+                    Tenho conhecimentos em Java, HTML, CSS e JavaScript.
+                    Gosto de tecnologia, programação e desenvolvimento
+                    de soluções digitais.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projetos" class="btn btn-primary">
+                        Ver projetos
+                    </a>
+
+                    <a href="#contato" class="btn btn-outline">
+                        Entrar em contato
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <div class="code-window">
+                    <div class="window-header">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <pre><code><span class="code-purple">public class</span> Portfolio {
+
+    <span class="code-purple">public static void</span> main(String[] args) {
+
+        String name = <span class="code-gold">"Karla Alves"</span>;
+
+        String[] skills = {
+            <span class="code-gold">"Java"</span>,
+            <span class="code-gold">"HTML"</span>,
+            <span class="code-gold">"CSS"</span>,
+            <span class="code-gold">"JavaScript"</span>
+        };
+
+        System.out.println(name);
+    }
+}</code></pre>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- SOBRE -->
+        <section class="section container" id="sobre">
+
+            <div class="section-title">
+                <span>CONHEÇA UM POUCO MAIS</span>
+                <h2>Sobre <strong>mim</strong></h2>
+            </div>
+
+            <div class="about-content">
+
+                <div class="about-text">
+                    <h3>Olá! Eu sou Karla Alves.</h3>
+
+                    <p>
+                        Sou uma pessoa interessada em tecnologia e
+                        desenvolvimento de software. Estou construindo
+                        minha trajetória na programação e buscando
+                        aprimorar constantemente meus conhecimentos.
+                    </p>
+
+                    <p>
+                        Tenho conhecimentos em Java, HTML, CSS e
+                        JavaScript. Utilizo este espaço para apresentar
+                        meus estudos, projetos e minha evolução na área
+                        de tecnologia.
+                    </p>
+
+                    <p>
+                        Meu objetivo é continuar aprendendo, desenvolver
+                        soluções e ampliar minhas experiências na área.
+                    </p>
+                </div>
+
+                <div class="about-info">
+
+                    <article class="info-card">
+                        <span class="info-icon">💻</span>
+                        <h3>Programação</h3>
+                        <p>Desenvolvimento de soluções utilizando código.</p>
+                    </article>
+
+                    <article class="info-card">
+                        <span class="info-icon">📚</span>
+                        <h3>Aprendizado</h3>
+                        <p>Estudo e evolução constante em tecnologia.</p>
+                    </article>
+
+                    <article class="info-card">
+                        <span class="info-icon">🚀</span>
+                        <h3>Projetos</h3>
+                        <p>Prática e desenvolvimento de novos projetos.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- HABILIDADES -->
+        <section class="section skills-section" id="habilidades">
+
+            <div class="container">
+                <div class="section-title">
+                    <span>TECNOLOGIAS</span>
+                    <h2>Minhas <strong>habilidades</strong></h2>
+                </div>
+
+                <div class="skills-grid">
+
+                    <article class="skill-card">
+                        <div class="skill-icon">☕</div>
+                        <h3>Java</h3>
+                        <p>Linguagem de programação.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">🌐</div>
+                        <h3>HTML</h3>
+                        <p>Estruturação de páginas web.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">🎨</div>
+                        <h3>CSS</h3>
+                        <p>Estilização e layouts web.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">⚡</div>
+                        <h3>JavaScript</h3>
+                        <p>Interatividade em páginas web.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJETOS -->
+        <section class="section container" id="projetos">
+
+            <div class="section-title">
+                <span>MEU TRABALHO</span>
+                <h2>Meus <strong>projetos</strong></h2>
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <span>☕</span>
+                    </div>
+
+                    <div class="project-content">
+                        <h3>Projetos em Java</h3>
+
+                        <p>
+                            Exercícios e aplicações desenvolvidas
+                            durante meus estudos de programação.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Java</span>
+                        </div>
+
+                        <a href="https://github.com/KarlaAlves2024"
+                           target="_blank" rel="noopener noreferrer">
+                            Ver no GitHub →
+                        </a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <span>🌐</span>
+                    </div>
+
+                    <div class="project-content">
+                        <h3>Projetos Web</h3>
+
+                        <p>
+                            Projetos utilizando HTML, CSS e JavaScript
+                            para desenvolver páginas web.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <a href="https://github.com/KarlaAlves2024"
+                           target="_blank" rel="noopener noreferrer">
+                            Ver no GitHub →
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section class="section contact-section" id="contato">
+
+            <div class="container">
+                <div class="section-title">
+                    <span>VAMOS CONVERSAR?</span>
+                    <h2>Entre em <strong>contato</strong></h2>
+                </div>
+
+                <div class="contact-content">
+                    <p>
+                        Obrigada por visitar meu portfólio!
+                        Conheça meus projetos e acompanhe minha
+                        evolução pelo GitHub.
+                    </p>
+
+                    <a href="https://github.com/KarlaAlves2024"
+                       target="_blank" rel="noopener noreferrer"
+                       class="btn btn-primary">
+                        Acessar meu GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <p>
+            © <span id="year"></span> Karla Alves.
+            Todos os direitos reservados.
+        </p>
+
+        <p>Desenvolvido com dedicação.</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
